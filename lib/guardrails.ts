@@ -19,7 +19,8 @@ const EARLY_LEAK_PATTERNS: readonly RegExp[] = [
   /\blow\s*(?:=|is|:)\s*5\b/i,
   /\bhigh\s*(?:=|is|:)\s*5\b/i,
   /\bindex\s*5\b/i,
-  /\b3\s+middle\s+elements?\b/i,
+  /\bthree\b/i,
+  /\b3\s+(?:middle\s+elements?|iterations?|steps?|comparisons?|elements?|times?)\b/i,
 ];
 
 const HINT2_LEAK_PATTERNS: readonly RegExp[] = [
@@ -30,7 +31,8 @@ const HINT2_LEAK_PATTERNS: readonly RegExp[] = [
   /\bhigh\s*(?:=|is|:)\s*5\b/i,
   /\bindex\s*5\b/i,
   /\bfound\s+at\s+(?:index\s*)?5\b/i,
-  /\b3\s+middle\s+elements?\b/i,
+  /\bthree\b/i,
+  /\b3\s+(?:middle\s+elements?|iterations?|steps?|comparisons?|elements?|times?)\b/i,
 ];
 
 /** Strips control characters (preserving newlines/tabs) without truncating. */

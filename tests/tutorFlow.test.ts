@@ -676,6 +676,9 @@ describe("AI Learning Companion — Phase 1 Core Engine & Route Integration", ()
     expect(sanitizeHintReply("Check array[5] = 31", 2)).toBe(
       CONCEPT_CARD.hints.hint2
     );
+    expect(sanitizeHintReply("Count across your three iterations.", 2)).toBe(
+      CONCEPT_CARD.hints.hint2
+    );
     expect(sanitizeRedirectReply("Focus on array[4]")).toBe(
       CONCEPT_CARD.redirects.offTopic
     );
